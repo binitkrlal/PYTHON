@@ -1,0 +1,110 @@
+{
+  "config": "{\"version\": \"5.55\", \"activeSectionIndex\": 0}",
+  "sections": [
+    {
+      "name": "ReportSectionRetail",
+      "displayName": "Returns and discounts | INR",
+      "ordinal": 0,
+      "width": 1280,
+      "height": 720,
+      "displayOption": 1,
+      "filters": "[]",
+      "config": "{}",
+      "visualContainers": [
+        {
+          "x": 10,
+          "y": 10,
+          "width": 305,
+          "height": 140,
+          "z": 0,
+          "tabOrder": 0,
+          "config": "{\"name\": \"00000000000000000001\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 10, \"y\": 10, \"width\": 305, \"height\": 140, \"z\": 0, \"tabOrder\": 0}}], \"singleVisual\": {\"visualType\": \"card\", \"projections\": {\"Values\": [{\"queryRef\": \"Orders.Order Count\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"o\", \"Entity\": \"Orders\", \"Type\": 0}], \"Select\": [{\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"o\"}}, \"Property\": \"Order Count\"}, \"Name\": \"Orders.Order Count\", \"NativeReferenceName\": \"Order Count\"}]}, \"drillFilterOtherVisuals\": true}}",
+          "filters": "[]"
+        },
+        {
+          "x": 325,
+          "y": 10,
+          "width": 305,
+          "height": 140,
+          "z": 1,
+          "tabOrder": 1,
+          "config": "{\"name\": \"00000000000000000002\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 325, \"y\": 10, \"width\": 305, \"height\": 140, \"z\": 1, \"tabOrder\": 1}}], \"singleVisual\": {\"visualType\": \"card\", \"projections\": {\"Values\": [{\"queryRef\": \"Orders.Net Sales\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"o\", \"Entity\": \"Orders\", \"Type\": 0}], \"Select\": [{\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"o\"}}, \"Property\": \"Net Sales\"}, \"Name\": \"Orders.Net Sales\", \"NativeReferenceName\": \"Net Sales\"}]}, \"drillFilterOtherVisuals\": true}}",
+          "filters": "[]"
+        },
+        {
+          "x": 640,
+          "y": 10,
+          "width": 305,
+          "height": 140,
+          "z": 2,
+          "tabOrder": 2,
+          "config": "{\"name\": \"00000000000000000003\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 640, \"y\": 10, \"width\": 305, \"height\": 140, \"z\": 2, \"tabOrder\": 2}}], \"singleVisual\": {\"visualType\": \"card\", \"projections\": {\"Values\": [{\"queryRef\": \"Orders.Total Contribution\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"o\", \"Entity\": \"Orders\", \"Type\": 0}], \"Select\": [{\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"o\"}}, \"Property\": \"Total Contribution\"}, \"Name\": \"Orders.Total Contribution\", \"NativeReferenceName\": \"Total Contribution\"}]}, \"drillFilterOtherVisuals\": true}}",
+          "filters": "[]"
+        },
+        {
+          "x": 955,
+          "y": 10,
+          "width": 305,
+          "height": 140,
+          "z": 3,
+          "tabOrder": 3,
+          "config": "{\"name\": \"00000000000000000004\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 955, \"y\": 10, \"width\": 305, \"height\": 140, \"z\": 3, \"tabOrder\": 3}}], \"singleVisual\": {\"visualType\": \"card\", \"projections\": {\"Values\": [{\"queryRef\": \"Orders.Return Rate\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"o\", \"Entity\": \"Orders\", \"Type\": 0}], \"Select\": [{\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"o\"}}, \"Property\": \"Return Rate\"}, \"Name\": \"Orders.Return Rate\", \"NativeReferenceName\": \"Return Rate\"}]}, \"drillFilterOtherVisuals\": true}}",
+          "filters": "[]"
+        },
+        {
+          "x": 10,
+          "y": 170,
+          "width": 620,
+          "height": 320,
+          "z": 4,
+          "tabOrder": 4,
+          "config": "{\"name\": \"00000000000000000005\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 10, \"y\": 170, \"width\": 620, \"height\": 320, \"z\": 4, \"tabOrder\": 4}}], \"singleVisual\": {\"visualType\": \"clusteredBarChart\", \"projections\": {\"Category\": [{\"queryRef\": \"Orders.Category\"}], \"Y\": [{\"queryRef\": \"Orders.Total Contribution\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"o\", \"Entity\": \"Orders\", \"Type\": 0}], \"Select\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"o\"}}, \"Property\": \"Category\"}, \"Name\": \"Orders.Category\", \"NativeReferenceName\": \"Category\"}, {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"o\"}}, \"Property\": \"Total Contribution\"}, \"Name\": \"Orders.Total Contribution\", \"NativeReferenceName\": \"Total Contribution\"}]}, \"drillFilterOtherVisuals\": true}}",
+          "filters": "[]"
+        },
+        {
+          "x": 650,
+          "y": 170,
+          "width": 610,
+          "height": 320,
+          "z": 5,
+          "tabOrder": 5,
+          "config": "{\"name\": \"00000000000000000006\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 650, \"y\": 170, \"width\": 610, \"height\": 320, \"z\": 5, \"tabOrder\": 5}}], \"singleVisual\": {\"visualType\": \"clusteredColumnChart\", \"projections\": {\"Category\": [{\"queryRef\": \"Orders.Discount\"}], \"Y\": [{\"queryRef\": \"Orders.Per Order\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"o\", \"Entity\": \"Orders\", \"Type\": 0}], \"Select\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"o\"}}, \"Property\": \"Discount\"}, \"Name\": \"Orders.Discount\", \"NativeReferenceName\": \"Discount\"}, {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"o\"}}, \"Property\": \"Per Order\"}, \"Name\": \"Orders.Per Order\", \"NativeReferenceName\": \"Per Order\"}]}, \"drillFilterOtherVisuals\": true}}",
+          "filters": "[]"
+        },
+        {
+          "x": 10,
+          "y": 500,
+          "width": 620,
+          "height": 210,
+          "z": 6,
+          "tabOrder": 6,
+          "config": "{\"name\": \"00000000000000000007\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 10, \"y\": 500, \"width\": 620, \"height\": 210, \"z\": 6, \"tabOrder\": 6}}], \"singleVisual\": {\"visualType\": \"clusteredBarChart\", \"projections\": {\"Category\": [{\"queryRef\": \"Orders.Category\"}], \"Y\": [{\"queryRef\": \"Orders.Return Rate\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"o\", \"Entity\": \"Orders\", \"Type\": 0}], \"Select\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"o\"}}, \"Property\": \"Category\"}, \"Name\": \"Orders.Category\", \"NativeReferenceName\": \"Category\"}, {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"o\"}}, \"Property\": \"Return Rate\"}, \"Name\": \"Orders.Return Rate\", \"NativeReferenceName\": \"Return Rate\"}]}, \"drillFilterOtherVisuals\": true}}",
+          "filters": "[]"
+        },
+        {
+          "x": 650,
+          "y": 500,
+          "width": 300,
+          "height": 210,
+          "z": 7,
+          "tabOrder": 7,
+          "config": "{\"name\": \"00000000000000000008\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 650, \"y\": 500, \"width\": 300, \"height\": 210, \"z\": 7, \"tabOrder\": 7}}], \"singleVisual\": {\"visualType\": \"slicer\", \"projections\": {\"Values\": [{\"queryRef\": \"Orders.City\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"o\", \"Entity\": \"Orders\", \"Type\": 0}], \"Select\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"o\"}}, \"Property\": \"City\"}, \"Name\": \"Orders.City\", \"NativeReferenceName\": \"City\"}]}, \"drillFilterOtherVisuals\": true}}",
+          "filters": "[]"
+        },
+        {
+          "x": 960,
+          "y": 500,
+          "width": 300,
+          "height": 210,
+          "z": 8,
+          "tabOrder": 8,
+          "config": "{\"name\": \"00000000000000000009\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 960, \"y\": 500, \"width\": 300, \"height\": 210, \"z\": 8, \"tabOrder\": 8}}], \"singleVisual\": {\"visualType\": \"slicer\", \"projections\": {\"Values\": [{\"queryRef\": \"Orders.Category\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"o\", \"Entity\": \"Orders\", \"Type\": 0}], \"Select\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"o\"}}, \"Property\": \"Category\"}, \"Name\": \"Orders.Category\", \"NativeReferenceName\": \"Category\"}]}, \"drillFilterOtherVisuals\": true}}",
+          "filters": "[]"
+        }
+      ]
+    }
+  ],
+  "filters": "[]",
+  "resourcePackages": [],
+  "layoutOptimization": 0
+}
