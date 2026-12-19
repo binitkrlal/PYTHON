@@ -1,0 +1,11 @@
+Order Count = COUNTROWS(Orders)
+
+Net Sales = SUM(Orders[Revenue])
+
+Total Contribution = SUM(Orders[Contribution])
+
+Return Rate = DIVIDE(SUM(Orders[Returned]), [Order Count])
+
+Per Order = DIVIDE([Total Contribution],[Order Count])
+
+Contribution Margin = DIVIDE([Total Contribution],[Net Sales])
